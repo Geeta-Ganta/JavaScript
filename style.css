@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.btn{
+    background-color: black;
+    color: white;
+    border-radius: 15px;    
+    padding: 15px 35px;
+    font-size: 17px;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: .5s background-color;
+    white-space: nowrap;
+}
+.btn:hover{
+  background-color: whitesmoke;
+  color: black;
+}
+.split {
+    width: 50%;
+    height: 100%;
+    top: 0;
+    overflow: hidden;
+}
+.split.left{
+    position: absolute;
+    left: 0;
+    background-color: rgb(207, 238, 248);
+    background-image: url("https://images.unsplash.com/photo-1609945557891-8c7aa12de1d3?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+}
+.split.right{
+    position: absolute;
+    right: 0;
+    background-color: rgb(241, 209, 214);
+    background-image: url("https://images.unsplash.com/photo-1597762470488-3877b1f538c6?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+}
+h2{
+    font-size: 50px;
+    color: whitesmoke;
+    backdrop-filter: brightness(.5);
+    letter-spacing: 4px;
+}
+
+.active-left .left{
+    width: 60%;
+}
+.active-left .right{
+    width: 40%;
+}
+
+.active-right .right{
+    width: 60%;
+}
+
+.active-right .left{
+    width: 40%;
+}
+
+.left , .right{
+    transition: width 1s ease-in-out;
+}
+
